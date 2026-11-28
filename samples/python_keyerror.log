@@ -1,0 +1,17 @@
+2026-11-28 14:02:11,203 INFO  [main] Starting report-generator v1.4.2
+2026-11-28 14:02:11,207 INFO  [config] Loading configuration from config/settings.yaml
+2026-11-28 14:02:11,215 INFO  [config] Loaded 6 keys: app_name, log_level, output_dir, db_host, db_port, db_name
+2026-11-28 14:02:11,216 DEBUG [db] Connecting to postgres at 10.0.3.14:5432/reports
+2026-11-28 14:02:11,402 INFO  [db] Connection established
+2026-11-28 14:02:11,403 INFO  [job] Generating monthly report for 2026-10
+2026-11-28 14:02:12,881 INFO  [job] Fetched 18342 rows from table orders
+2026-11-28 14:02:12,990 INFO  [mailer] Preparing email notification
+Traceback (most recent call last):
+  File "/opt/report-generator/main.py", line 48, in <module>
+    run_job(cfg)
+  File "/opt/report-generator/job.py", line 112, in run_job
+    notify(cfg, report_path)
+  File "/opt/report-generator/mailer.py", line 21, in notify
+    server = smtplib.SMTP(cfg["smtp_host"], cfg["smtp_port"])
+KeyError: 'smtp_host'
+2026-11-28 14:02:12,995 ERROR [main] Job failed, exiting with code 1

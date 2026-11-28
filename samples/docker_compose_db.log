@@ -1,0 +1,20 @@
+api-1  | > api@2.3.0 start
+api-1  | > node dist/server.js
+api-1  |
+db-1   | PostgreSQL init process complete; ready for start up.
+api-1  | [2026-11-28T09:15:02.114Z] info: Loading environment (NODE_ENV=production)
+api-1  | [2026-11-28T09:15:02.120Z] info: DATABASE_URL=postgres://app:***@localhost:5432/appdb
+api-1  | [2026-11-28T09:15:02.341Z] info: Connecting to database...
+db-1   | 2026-11-28 09:15:02.402 UTC [1] LOG:  starting PostgreSQL 16.4 on x86_64-pc-linux-musl
+db-1   | 2026-11-28 09:15:02.403 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1   | 2026-11-28 09:15:02.411 UTC [1] LOG:  database system is ready to accept connections
+api-1  | [2026-11-28T09:15:02.356Z] error: Error: connect ECONNREFUSED 127.0.0.1:5432
+api-1  |     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16) {
+api-1  |   errno: -111,
+api-1  |   code: 'ECONNREFUSED',
+api-1  |   syscall: 'connect',
+api-1  |   address: '127.0.0.1',
+api-1  |   port: 5432
+api-1  | }
+api-1  | [2026-11-28T09:15:02.358Z] error: Could not connect to database, giving up.
+api-1 exited with code 1

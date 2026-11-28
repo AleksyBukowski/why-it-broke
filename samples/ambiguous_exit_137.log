@@ -1,0 +1,5 @@
+Task stopped at: 2026-11-28T03:12:44Z
+Stopped reason: Essential container in task exited
+Container: worker
+Exit code: 137
+Last status: STOPPED
